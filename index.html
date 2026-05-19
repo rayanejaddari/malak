@@ -1,0 +1,199 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Roman;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+<meta charset="UTF-8">\
+<meta name="viewport" content="width=device-width, initial-scale=1.0">\
+<title>Love Page</title>\
+\
+<style>\
+\
+*\{\
+    margin:0;\
+    padding:0;\
+    box-sizing:border-box;\
+    font-family:Arial, Helvetica, sans-serif;\
+\}\
+\
+body\{\
+    height:100vh;\
+    display:flex;\
+    justify-content:center;\
+    align-items:center;\
+    background:#fff7fb;\
+    overflow:hidden;\
+\}\
+\
+.container\{\
+    text-align:center;\
+\}\
+\
+.heart-container\{\
+    position:relative;\
+    width:220px;\
+    height:220px;\
+    margin:auto;\
+\}\
+\
+.big-heart\{\
+    font-size:160px;\
+    animation:float 2s ease-in-out infinite;\
+    display:inline-block;\
+\}\
+\
+.hearts\{\
+    position:absolute;\
+    top:50%;\
+    left:50%;\
+    transform:translate(-50%,-50%);\
+    width:100%;\
+    height:100%;\
+    pointer-events:none;\
+\}\
+\
+.heart\{\
+    position:absolute;\
+    color:#ff4f93;\
+    font-size:24px;\
+    animation:pop 1.5s infinite;\
+\}\
+\
+.heart:nth-child(1)\{\
+    left:20px;\
+    top:60px;\
+\}\
+\
+.heart:nth-child(2)\{\
+    right:20px;\
+    top:80px;\
+    animation-delay:0.5s;\
+\}\
+\
+.heart:nth-child(3)\{\
+    left:90px;\
+    top:10px;\
+    animation-delay:1s;\
+\}\
+\
+h1\{\
+    margin-top:25px;\
+    font-size:42px;\
+    color:#ff2f7f;\
+    font-weight:800;\
+\}\
+\
+.buttons\{\
+    margin-top:35px;\
+    display:flex;\
+    justify-content:center;\
+    gap:20px;\
+\}\
+\
+button\{\
+    width:120px;\
+    height:60px;\
+    border:none;\
+    border-radius:18px;\
+    font-size:24px;\
+    font-weight:bold;\
+    cursor:pointer;\
+    transition:0.3s;\
+\}\
+\
+.yes\{\
+    background:#ff2f7f;\
+    color:white;\
+    box-shadow:0 6px 15px rgba(255,47,127,0.35);\
+\}\
+\
+.no\{\
+    background:white;\
+    color:#ff2f7f;\
+    border:3px solid #ffd1e2;\
+\}\
+\
+.yes:hover,\
+.no:hover\{\
+    transform:scale(1.08);\
+\}\
+\
+@keyframes float\{\
+    0%,100%\{\
+        transform:translateY(0px);\
+    \}\
+\
+    50%\{\
+        transform:translateY(-12px);\
+    \}\
+\}\
+\
+@keyframes pop\{\
+    0%\{\
+        transform:scale(0.5);\
+        opacity:0;\
+    \}\
+\
+    50%\{\
+        transform:scale(1.2);\
+        opacity:1;\
+    \}\
+\
+    100%\{\
+        transform:scale(0.5);\
+        opacity:0;\
+    \}\
+\}\
+\
+</style>\
+</head>\
+\
+<body>\
+\
+<div class="container">\
+\
+    <div class="heart-container">\
+\
+        <div class="big-heart">\uc0\u10084 \u65039 </div>\
+\
+        <div class="hearts">\
+            <div class="heart">\uc0\u10084 </div>\
+            <div class="heart">\uc0\u10084 </div>\
+            <div class="heart">\uc0\u10084 </div>\
+        </div>\
+\
+    </div>\
+\
+    <h1>Wach Katbghinii?</h1>\
+\
+    <div class="buttons">\
+        <button class="yes" onclick="growYes()">AH</button>\
+        <button class="no" onclick="growYes()">LA</button>\
+    </div>\
+\
+</div>\
+\
+<script>\
+\
+let yesSize = 120;\
+\
+function growYes()\{\
+\
+    yesSize += 25;\
+\
+    document.querySelector(".yes").style.width = yesSize + "px";\
+    document.querySelector(".yes").style.height = (yesSize / 2) + "px";\
+    document.querySelector(".yes").style.fontSize = (yesSize / 5) + "px";\
+\}\
+\
+</script>\
+\
+</body>\
+</html>}
